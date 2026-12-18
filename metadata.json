@@ -1,0 +1,6 @@
+{
+  "name": "Shree Ananth Clinic",
+  "description": "Ayurvedic and general healthcare clinic in Ananth Nagar Phase 2, Electronic City, Bengaluru. Book consultations online with Dr. N Rajesh Acharya (BAMS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
